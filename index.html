@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ポートフォリオサイト">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="トップへ戻る">PORTFOLIO</a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#works">Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">MY PORTFOLIO</p>
+          <h1>ものづくりで、<br><span>価値を届けたい。</span></h1>
+          <p class="hero-text">
+            名前を入れてください。<br>
+            あなたの役割や得意分野をここに記載します。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#works">制作物を見る</a>
+            <a class="button button-secondary" href="#contact">お問い合わせ</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="ポートフォリオのイメージ">
+          <div class="visual-card">
+            <span class="visual-dot dot-one"></span>
+            <span class="visual-dot dot-two"></span>
+            <span class="visual-dot dot-three"></span>
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+            <div class="visual-mark">PORT<br>FOLIO</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">01</p>
+          <h2>About</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-lead">
+            <p>こんにちは、<br><strong>○○と申します。</strong></p>
+          </div>
+          <div class="about-copy">
+            <p>
+              ここに自己紹介文を入れます。興味を持ったきっかけ、現在の目標、
+              大切にしている価値観などを記載することで、あなたらしさを伝えられます。
+            </p>
+            <p>
+              今は学習しながら、見やすく使いやすいWeb制作を目指しています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">02</p>
+          <h2>Skills</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <p class="skill-number">01</p>
+            <h3>HTML</h3>
+            <p>セマンティックなマークアップと、基本的なページ構造の設計。</p>
+          </article>
+          <article class="skill-card">
+            <p class="skill-number">02</p>
+            <h3>CSS</h3>
+            <p>レスポンシブなレイアウトや、統一感のあるデザインの実装。</p>
+          </article>
+          <article class="skill-card">
+            <p class="skill-number">03</p>
+            <h3>Design</h3>
+            <p>配色、余白、タイポグラフィを意識した見やすい画面づくり。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">03</p>
+          <h2>Works</h2>
+        </div>
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="work-image work-image-one">
+              <span>01</span>
+            </div>
+            <div class="work-info">
+              <p class="work-category">Website</p>
+              <h3>制作物タイトル</h3>
+              <p>制作物の概要や使用技術を簡潔に紹介します。</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image work-image-two">
+              <span>02</span>
+            </div>
+            <div class="work-info">
+              <p class="work-category">Landing Page</p>
+              <h3>制作物タイトル</h3>
+              <p>制作物の概要や使用技術を簡潔に紹介します。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="section-label">04</p>
+          <h2>Let's work together.</h2>
+        </div>
+        <a class="contact-link" href="mailto:example@example.com">
+          example@example.com <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 My Portfolio</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
