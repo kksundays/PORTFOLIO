@@ -4,149 +4,280 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="ポートフォリオサイト">
-  <title>My Portfolio</title>
+  <title>KIYO GALARRY</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="#top" aria-label="トップへ戻る">PORTFOLIO</a>
-      <nav class="nav" aria-label="メインナビゲーション">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#works">Works</a>
-        <a href="#contact">Contact</a>
+      <a class="logo" href="#top" aria-label="トップへ戻る">KIYO GALARRY</a>
+      <nav class="nav" aria-label="セクションナビゲーション">
+        <a href="#photos">Photos</a>
+        <a href="#movies">Movies</a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero" id="top">
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <p class="eyebrow">MY PORTFOLIO</p>
-          <h1>ものづくりで、<br><span>価値を届けたい。</span></h1>
-          <p class="hero-text">
-            名前を入れてください。<br>
-            あなたの役割や得意分野をここに記載します。
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#works">制作物を見る</a>
-            <a class="button button-secondary" href="#contact">お問い合わせ</a>
-          </div>
+      <img id="hero-photo" src="Photo/DSC06003.jpg" alt="">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-title">
+        <p>PHOTOGRAPHY / CINEMA</p>
+        <h1>KIYO<br>GALARRY</h1>
+      </div>
+    </section>
+
+    <section class="photo-section" id="photos">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">01 / PHOTOGRAPHS</p>
         </div>
 
-        <div class="hero-visual" aria-label="ポートフォリオのイメージ">
-          <div class="visual-card">
-            <span class="visual-dot dot-one"></span>
-            <span class="visual-dot dot-two"></span>
-            <span class="visual-dot dot-three"></span>
-            <div class="visual-orbit orbit-one"></div>
-            <div class="visual-orbit orbit-two"></div>
-            <div class="visual-mark">PORT<br>FOLIO</div>
+        <div class="photo-gallery" aria-label="撮影した写真ギャラリー">
+          <div class="photo-stage">
+            <button class="photo-arrow photo-arrow-prev" type="button" aria-label="前の写真">←</button>
+            <figure class="photo-frame">
+              <button class="photo-expand" type="button" aria-label="写真を全画面で見る">全画面で見る <span aria-hidden="true">↗</span></button>
+              <img id="photo-main" src="Photo/DSC06003.jpg" alt="撮影写真 01">
+              <figcaption>
+                <span id="photo-count">01 / 11</span>
+                <span id="photo-name">DSC06003</span>
+              </figcaption>
+            </figure>
+            <button class="photo-arrow photo-arrow-next" type="button" aria-label="次の写真">→</button>
+          </div>
+
+          <div class="photo-thumbnails" role="list" aria-label="写真一覧">
+            <button class="photo-thumb is-active" type="button" role="listitem" data-index="0" aria-label="写真 1 を表示"><img src="Photo/DSC06003.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="1" aria-label="写真 2 を表示"><img src="Photo/DSC06116.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="2" aria-label="写真 3 を表示"><img src="Photo/DSC06126.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="3" aria-label="写真 4 を表示"><img src="Photo/DSC06333.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="4" aria-label="写真 5 を表示"><img src="Photo/DSC06467.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="5" aria-label="写真 6 を表示"><img src="Photo/DSC06488.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="6" aria-label="写真 7 を表示"><img src="Photo/DSC06558.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="7" aria-label="写真 7 を表示"><img src="Photo/DSC06653.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="8" aria-label="写真 8 を表示"><img src="Photo/DSC06677.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="9" aria-label="写真 9 を表示"><img src="Photo/DSC06707.jpg" alt=""></button>
+            <button class="photo-thumb" type="button" role="listitem" data-index="10" aria-label="写真 10 を表示"><img src="Photo/DSC06747.jpg" alt=""></button>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">01</p>
-          <h2>About</h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-lead">
-            <p>こんにちは、<br><strong>○○と申します。</strong></p>
-          </div>
-          <div class="about-copy">
-            <p>
-              ここに自己紹介文を入れます。興味を持ったきっかけ、現在の目標、
-              大切にしている価値観などを記載することで、あなたらしさを伝えられます。
-            </p>
-            <p>
-              今は学習しながら、見やすく使いやすいWeb制作を目指しています。
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-muted" id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">02</p>
-          <h2>Skills</h2>
-        </div>
-        <div class="skill-grid">
-          <article class="skill-card">
-            <p class="skill-number">01</p>
-            <h3>HTML</h3>
-            <p>セマンティックなマークアップと、基本的なページ構造の設計。</p>
-          </article>
-          <article class="skill-card">
-            <p class="skill-number">02</p>
-            <h3>CSS</h3>
-            <p>レスポンシブなレイアウトや、統一感のあるデザインの実装。</p>
-          </article>
-          <article class="skill-card">
-            <p class="skill-number">03</p>
-            <h3>Design</h3>
-            <p>配色、余白、タイポグラフィを意識した見やすい画面づくり。</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="works">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">03</p>
-          <h2>Works</h2>
-        </div>
-        <div class="works-grid">
-          <article class="work-card">
-            <div class="work-image work-image-one">
+    <section class="movie-section" id="movies">
+      <div class="container movie-grid">
+        <div class="movie-heading">
+          <p class="section-label">02 / MOVIES</p>
+          <h2>映画の感想</h2>
+          <nav class="cinema-list" aria-label="映画感想一覧">
+            <button class="cinema-item is-active" type="button" data-file="Cinema/映画タイトル1.md">
               <span>01</span>
-            </div>
-            <div class="work-info">
-              <p class="work-category">Website</p>
-              <h3>制作物タイトル</h3>
-              <p>制作物の概要や使用技術を簡潔に紹介します。</p>
-            </div>
-          </article>
-          <article class="work-card">
-            <div class="work-image work-image-two">
+              映画タイトル1
+            </button>
+            <button class="cinema-item" type="button" data-file="Cinema/映画タイトル2.md">
               <span>02</span>
-            </div>
-            <div class="work-info">
-              <p class="work-category">Landing Page</p>
-              <h3>制作物タイトル</h3>
-              <p>制作物の概要や使用技術を簡潔に紹介します。</p>
-            </div>
-          </article>
+              映画タイトル2
+            </button>
+          </nav>
         </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner">
-        <div>
-          <p class="section-label">04</p>
-          <h2>Let's work together.</h2>
-        </div>
-        <a class="contact-link" href="mailto:example@example.com">
-          example@example.com <span aria-hidden="true">↗</span>
-        </a>
+        <article class="cinema-content" id="cinema-content" aria-live="polite">
+          <p>読み込み中…</p>
+        </article>
       </div>
     </section>
   </main>
 
+  <dialog class="photo-lightbox" id="photo-lightbox" aria-label="全画面写真ビュー">
+    <button class="lightbox-close" type="button" aria-label="全画面表示を閉じる">閉じる ×</button>
+    <button class="lightbox-arrow lightbox-prev" type="button" aria-label="前の写真">←</button>
+    <figure>
+      <img id="photo-lightbox-main" src="Photo/DSC06003.jpg" alt="撮影写真 01">
+      <figcaption id="photo-lightbox-caption">01 / 11&nbsp;&nbsp; DSC06003</figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-next" type="button" aria-label="次の写真">→</button>
+  </dialog>
+
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 My Portfolio</p>
-      <a href="#top">Back to top ↑</a>
+      <p>KIYO GALARRY</p>
+      <a href="#top">TOP ↑</a>
     </div>
   </footer>
+
+  <script>
+    const photoFiles = [
+      "DSC06003", "DSC06116", "DSC06126", "DSC06333", "DSC06467",
+      "DSC06488", "DSC06558", "DSC06653", "DSC06677", "DSC06707", "DSC06747"
+    ];
+
+    const heroPhoto = document.querySelector("#hero-photo");
+    let heroPhotoIndex = 0;
+
+    const mainPhoto = document.querySelector("#photo-main");
+    const photoCount = document.querySelector("#photo-count");
+    const photoName = document.querySelector("#photo-name");
+    const thumbnails = [...document.querySelectorAll(".photo-thumb")];
+    const lightbox = document.querySelector("#photo-lightbox");
+    const lightboxMain = document.querySelector("#photo-lightbox-main");
+    const lightboxCaption = document.querySelector("#photo-lightbox-caption");
+    const photoExpand = document.querySelector(".photo-expand");
+    let currentPhoto = 0;
+
+    function showPhoto(index, shouldScroll = true) {
+      currentPhoto = (index + photoFiles.length) % photoFiles.length;
+      const name = photoFiles[currentPhoto];
+
+      mainPhoto.classList.add("is-changing");
+      window.setTimeout(() => {
+        mainPhoto.src = `Photo/${name}.jpg`;
+        mainPhoto.alt = `撮影写真 ${String(currentPhoto + 1).padStart(2, "0")}`;
+        mainPhoto.classList.remove("is-changing");
+      }, 160);
+
+      photoCount.textContent = `${String(currentPhoto + 1).padStart(2, "0")} / ${photoFiles.length}`;
+      photoName.textContent = name;
+      lightboxMain.src = `Photo/${name}.jpg`;
+      lightboxMain.alt = `撮影写真 ${String(currentPhoto + 1).padStart(2, "0")}`;
+      lightboxCaption.textContent = `${String(currentPhoto + 1).padStart(2, "0")} / ${photoFiles.length}  ${name}`;
+      thumbnails.forEach((thumb, thumbIndex) => thumb.classList.toggle("is-active", thumbIndex === currentPhoto));
+
+      if (shouldScroll) {
+        thumbnails[currentPhoto].scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+      }
+    }
+
+    document.querySelector(".photo-arrow-prev").addEventListener("click", () => showPhoto(currentPhoto - 1));
+    document.querySelector(".photo-arrow-next").addEventListener("click", () => showPhoto(currentPhoto + 1));
+    thumbnails.forEach((thumb) => thumb.addEventListener("click", () => showPhoto(Number(thumb.dataset.index))));
+
+    const cinemaContent = document.querySelector("#cinema-content");
+    const cinemaItems = [...document.querySelectorAll(".cinema-item")];
+
+    function escapeHtml(value) {
+      return value
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function renderMarkdown(markdown) {
+      const lines = markdown.split("\n");
+      let html = "";
+      let listOpen = false;
+
+      lines.forEach((line) => {
+        const trimmed = line.trim();
+
+        if (!trimmed) {
+          if (listOpen) {
+            html += "</ul>";
+            listOpen = false;
+          }
+          return;
+        }
+
+        if (trimmed.startsWith("### ")) {
+          html += `<h3>${escapeHtml(trimmed.slice(4))}</h3>`;
+        } else if (trimmed.startsWith("## ")) {
+          html += `<h2>${escapeHtml(trimmed.slice(3))}</h2>`;
+        } else if (trimmed.startsWith("# ")) {
+          html += `<h1>${escapeHtml(trimmed.slice(2))}</h1>`;
+        } else if (/^[-*] /.test(trimmed)) {
+          if (!listOpen) {
+            html += "<ul>";
+            listOpen = true;
+          }
+          html += `<li>${escapeHtml(trimmed.replace(/^[-*] /, ""))}</li>`;
+        } else {
+          if (listOpen) {
+            html += "</ul>";
+            listOpen = false;
+          }
+          html += `<p>${escapeHtml(trimmed)}</p>`;
+        }
+      });
+
+      if (listOpen) html += "</ul>";
+      cinemaContent.innerHTML = html;
+    }
+
+    async function loadCinemaFile(filePath) {
+      cinemaContent.innerHTML = "<p>読み込み中…</p>";
+
+      try {
+        const response = await fetch(filePath);
+        if (!response.ok) throw new Error("Markdown file could not be loaded");
+        renderMarkdown(await response.text());
+      } catch (error) {
+        cinemaContent.innerHTML = "<p>感想ファイルを読み込めませんでした。</p>";
+      }
+    }
+
+    cinemaItems.forEach((item) => {
+      item.addEventListener("click", () => {
+        cinemaItems.forEach((otherItem) => otherItem.classList.remove("is-active"));
+        item.classList.add("is-active");
+        loadCinemaFile(item.dataset.file);
+      });
+    });
+
+    photoExpand.addEventListener("click", async () => {
+      lightbox.showModal();
+      if (lightbox.requestFullscreen) {
+        try {
+          await lightbox.requestFullscreen();
+        } catch (error) {
+          // フルスクリーンAPIが制限される環境ではダイアログ表示を継続
+        }
+      }
+    });
+
+    document.querySelector(".lightbox-close").addEventListener("click", async () => {
+      if (document.fullscreenElement) {
+        await document.exitFullscreen();
+      }
+      lightbox.close();
+    });
+
+    document.querySelector(".lightbox-prev").addEventListener("click", () => showPhoto(currentPhoto - 1));
+    document.querySelector(".lightbox-next").addEventListener("click", () => showPhoto(currentPhoto + 1));
+
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) {
+        lightbox.close();
+      }
+    });
+
+    lightbox.addEventListener("cancel", async () => {
+      if (document.fullscreenElement) {
+        await document.exitFullscreen();
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const isEditing = event.target.matches("input, textarea");
+      if (isEditing) return;
+
+      if (event.key === "ArrowLeft") showPhoto(currentPhoto - 1);
+      if (event.key === "ArrowRight") showPhoto(currentPhoto + 1);
+    });
+
+    window.setInterval(() => {
+      heroPhoto.classList.add("is-changing");
+      window.setTimeout(() => {
+        heroPhotoIndex = (heroPhotoIndex + 1) % photoFiles.length;
+        heroPhoto.src = `Photo/${photoFiles[heroPhotoIndex]}.jpg`;
+        heroPhoto.classList.remove("is-changing");
+      }, 800);
+    }, 5000);
+
+    showPhoto(0, false);
+    if (cinemaItems.length > 0) {
+      loadCinemaFile(cinemaItems[0].dataset.file);
+    }
+  </script>
 </body>
 </html>
