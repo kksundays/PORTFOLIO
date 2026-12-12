@@ -73,11 +73,11 @@
           <nav class="cinema-list" aria-label="映画感想一覧">
             <button class="cinema-item is-active" type="button" data-file="Cinema/映画タイトル1.md">
               <span>01</span>
-              映画タイトル1
+              <strong class="cinema-title">ODDESY</strong>
             </button>
             <button class="cinema-item" type="button" data-file="Cinema/映画タイトル2.md">
               <span>02</span>
-              映画タイトル2
+              <strong class="cinema-title">映画タイトル2</strong>
             </button>
           </nav>
         </div>
@@ -163,6 +163,22 @@
         .replace(/'/g, "&#039;");
     }
 
+    function renderInline(value) {
+      const linkPattern = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g;
+      let html = "";
+      let lastIndex = 0;
+      let match;
+
+      while ((match = linkPattern.exec(value)) !== null) {
+        html += escapeHtml(value.slice(lastIndex, match.index));
+        html += `<a href="${escapeHtml(match[2])}" target="_blank" rel="noopener noreferrer">${escapeHtml(match[1])}</a>`;
+        lastIndex = linkPattern.lastIndex;
+      }
+
+      html += escapeHtml(value.slice(lastIndex));
+      return html;
+    }
+
     function renderMarkdown(markdown) {
       const lines = markdown.split("\n");
       let html = "";
@@ -180,23 +196,23 @@
         }
 
         if (trimmed.startsWith("### ")) {
-          html += `<h3>${escapeHtml(trimmed.slice(4))}</h3>`;
+          html += `<h3>${renderInline(trimmed.slice(4))}</h3>`;
         } else if (trimmed.startsWith("## ")) {
-          html += `<h2>${escapeHtml(trimmed.slice(3))}</h2>`;
+          html += `<h2>${renderInline(trimmed.slice(3))}</h2>`;
         } else if (trimmed.startsWith("# ")) {
-          html += `<h1>${escapeHtml(trimmed.slice(2))}</h1>`;
+          html += `<h1>${renderInline(trimmed.slice(2))}</h1>`;
         } else if (/^[-*] /.test(trimmed)) {
           if (!listOpen) {
             html += "<ul>";
             listOpen = true;
           }
-          html += `<li>${escapeHtml(trimmed.replace(/^[-*] /, ""))}</li>`;
+          html += `<li>${renderInline(trimmed.replace(/^[-*] /, ""))}</li>`;
         } else {
           if (listOpen) {
             html += "</ul>";
             listOpen = false;
           }
-          html += `<p>${escapeHtml(trimmed)}</p>`;
+          html += `<p>${renderInline(trimmed)}</p>`;
         }
       });
 
@@ -208,9 +224,18 @@
       cinemaContent.innerHTML = "<p>読み込み中…</p>";
 
       try {
-        const response = await fetch(filePath);
+        const response = await fetch(`${filePath}?v=${Date.now()}`, { cache: "no-store" });
         if (!response.ok) throw new Error("Markdown file could not be loaded");
-        renderMarkdown(await response.text());
+
+        const markdown = await response.text();
+        renderMarkdown(markdown);
+
+        const titleMatch = markdown.match(/^#\s+(.+)$/m);
+        if (titleMatch) {
+          const activeItem = cinemaItems.find((item) => item.dataset.file === filePath);
+          const titleElement = activeItem?.querySelector(".cinema-title");
+          if (titleElement) titleElement.textContent = titleMatch[1].trim();
+        }
       } catch (error) {
         cinemaContent.innerHTML = "<p>感想ファイルを読み込めませんでした。</p>";
       }

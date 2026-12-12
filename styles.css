@@ -433,6 +433,21 @@ a {
   padding-left: 20px;
 }
 
+.cinema-title {
+  font-weight: 400;
+}
+
+.cinema-content a {
+  color: #d7ebdf;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.cinema-content a:hover {
+  color: #fff;
+}
+
 @media (max-width: 900px) {
   .hero-inner {
     grid-template-columns: 1fr 0.7fr;
